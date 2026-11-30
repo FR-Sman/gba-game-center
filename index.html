@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>GBA Game Center</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h2>🎮 GBA Game Center</h2>
+      <p>Play your favorite retro games</p>
+    </header>
+
+    <main id="library">
+      <div class="game-card">
+        <div class="cover">🔥</div>
+        <h3>Pokémon FireRed</h3>
+        <p>Game Boy Advance</p>
+        <button onclick="startGame()">PLAY NOW</button>
+      </div>
+    </main>
+
+    <section id="player-section" hidden>
+      <button class="back-btn" onclick="location.reload()">← Back</button>
+      <h2 id="game-title">Pokémon FireRed</h2>
+
+      <!-- EmulatorJS needs a sized container -->
+      <div class="emulator-wrapper">
+        <div id="game"></div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
